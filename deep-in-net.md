@@ -77,4 +77,4 @@ Ces compétences me serviront pour :
 
 
 
-![Image](sreenshots/Ex8.png)
+![Image](screenshots/Ex8.png)
