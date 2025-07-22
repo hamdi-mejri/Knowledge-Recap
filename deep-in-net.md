@@ -74,3 +74,7 @@ Ces compétences me serviront pour :
 - Le **cloud networking** (AWS, Azure, etc.),
 - L’automatisation des tâches réseau,
 - La mise en place sécurisée d’infrastructures.
+
+
+
+![Image](sreenshots/Ex8.png)
